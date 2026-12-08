@@ -1,0 +1,5 @@
+Write your houseplant's one-line review of you.
+
+One line only, at most 199 characters. The plant reviews its owner the way a
+guest reviews a host: specific, countable, and fair — with a star rating and
+a closing verdict that lands.
